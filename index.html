@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagvad Gita</title>
+    <link rel="stylesheet" href="assets/CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/CSS/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/CSS/style.css">
+</head>
+<body>
+    <header>
+        <section class="w-100 position-relative">
+            <img src="https://bhagavadgita.com/images/hero/bhagavad-gita-4x3-2048x1536.webp" class="w-100" alt="bg header image">
+            <div id="gradient" class="position-absolute top-0 start-0 end-0 bottom-0 z-1 text-center">
+                <h1 class="fw-bold d-4 pt-5 text-white headtext">Bhagavad Gita in<br>Hindi & English with Audio</h1>
+                <p class="text-white fs-3 headtext">Read, study, and practice the eternal wisdom of Lord Krishna's Bhagavad Gita</p>
+                <div class="row justify-content-center gap-4 pt-5">
+                    <a type="button" onclick="openChapter(0)" class="btn btn-danger w-25">Read now ></a>
+                    <a type="button" href="https://bhagavadgita.com/about" class="btn btn-light w-25">Learn More</a>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="p-5">
+            <h1 class="mb-5">Chapters</h1>
+            <div class="row" id="chapters">
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="assets/JS/bootstrap.bundle.min.js"></script>
+    <script src="assets/JS/script.js"></script>
+    <script>
+        main();
+    </script>
+</body>
+</html>

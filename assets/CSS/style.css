@@ -1,0 +1,16 @@
+#chaptercard{
+    cursor: pointer;
+    transition: all 0.1s ease-in-out;
+}
+
+#chaptercard:hover{
+    box-shadow: var(--bs-box-shadow-lg);
+}
+
+#gradient{
+    background: linear-gradient(transparent, white);
+}
+
+.headtext{
+    text-shadow: 0px 0px 10px black;
+}
