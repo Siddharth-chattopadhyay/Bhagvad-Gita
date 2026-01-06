@@ -1,4 +1,5 @@
 <h1>Bahgvad Gita</h1>
+<h2>This website is using this API (https://vedicscriptures.github.io)</h2>
 
 <h2>Screenshots with their descriptions</h2>
 
